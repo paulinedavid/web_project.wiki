@@ -5,13 +5,9 @@ Version 0.1
 
 - /{section}/{action}
 
--------------
-
 ## Request Info
 
 - Toutes les requêtes doivent inclure un token qui permet d'identifier l'utilisateur à l'origine de la requête et donc ses autorisations.
-
--------------
 
 ## Endpoints
 
