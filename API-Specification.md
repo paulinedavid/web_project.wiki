@@ -76,14 +76,16 @@ Version 0.1
 : - theme:int - Identifiant du thème<br>
 
 **/vid/**<br>
-- /vid/new - Ajouter une vidéo <br>
+- /vid/new - Ajouter une vidéo == NEEDS REVIEW <br>
 : - title:string - Titre de la vidéo<br>
 : - description:string - Description de la vidéo<br>
 : - org:int - Identifiant de l'association qui upload la vidéo<br>
 : - theme:int - Identifiant du thème de la vidéo (FACULTATIF)<br>
-: - file:any - Fichier de la vidéo<br>
+~~: - file:any - Fichier de la vidéo~~<br>
 : - thumbnail:any - Miniature de la vidéo<br>
 : -> Returns: id:int - Identifiant de la vidéo<br>
+- /vid/upload - Utilisé par le client pour uploader un fichier vidéo == NEEDS REVIEW<br>
+: - file:any - Le fichier<br>
 - /vid/changeTitle - Modifie le titre d'une vidéo<br>
 : - id:int - Identifiant de la vidéo<br>
 : - title:string - Nouveau titre de la vidéo<br>
